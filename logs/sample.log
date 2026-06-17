@@ -1,0 +1,9 @@
+2026-06-16 10:15:32 LOGIN_FAILED user=admin ip=192.168.1.50
+2026-06-16 10:15:44 LOGIN_FAILED user=admin ip=192.168.1.50
+2026-06-16 10:16:01 LOGIN_FAILED user=admin ip=192.168.1.50
+2026-06-16 10:16:13 LOGIN_FAILED user=root ip=192.168.1.50
+2026-06-16 10:16:29 LOGIN_FAILED user=admin ip=192.168.1.50
+2026-06-16 10:17:02 LOGIN_SUCCESS user=maria ip=192.168.1.20
+2026-06-16 10:18:11 LOGIN_FAILED user=test ip=10.0.0.8
+2026-06-16 10:19:05 PASSWORD_RESET user=maria ip=192.168.1.20
+linea con formato incorrecto para probar el parser
